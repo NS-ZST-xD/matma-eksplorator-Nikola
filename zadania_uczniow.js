@@ -5,12 +5,12 @@
 // Rozwiąż konflikt podczas git merge, zachowując SWOJE imię i SWOJE zadanie!
 
 const profilUcznia = {
-    imieNazwisko: "SZEF PROJEKTU (Nadpisano na gałęzi main - zastąp swoim imieniem!)",
+    imieNazwisko: "Nikola Sołtys",
     klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Zadanie Tymczasowe Szefa (Zastąp swoim zadaniem!)",
-    trescZadania: "Ile wynosi 2 + 2 * 2? (Pamiętaj o kolejności wykonywania działań!).",
-    wzorMatematyczny: "2 + (2 * 2) = 2 + 4 = 6",
-    poprawnaOdpowiedz: "6",
-    podpowiedz: "Najpierw mnożenie, potem dodawanie!",
+    tytulZadania: "Zagadka watości bezwzględnej",
+    trescZadania: "Jaką postać przyjmie wyrażenie |2√3 - 4| po opuszczeniu znaku wartości bezwzględnej?",
+    wzorMatematyczny: "|x| = x gdy x >=0, |x| = -x gdy x<0",
+    poprawnaOdpowiedz: "-2√3 + 4",
+    podpowiedz: "Sprawdź ile w przybliżeniu to √3",
     wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
 };
