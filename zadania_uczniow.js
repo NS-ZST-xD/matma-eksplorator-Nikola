@@ -8,12 +8,12 @@
 //    "AKTYWNE - Wdrożono automatycznie przez Git Push!"
 
 const profilUcznia = {
-    imieNazwisko: "WPISZ SWOJE IMIĘ I NAZWISKO",
+    imieNazwisko: "Nikola Sołtys",
     klasa: "4 Technikum Programistyczne",
-    tytulZadania: "Zagadka Trójkąta Prostokątnego (Twierdzenie Pitagorasa)",
-    trescZadania: "Trójkąt prostokątny ma przyprostokątne o długości a = 6 cm oraz b = 8 cm. Oblicz długość przeciwprostokątnej c (wpisz samą liczbę).",
-    wzorMatematyczny: "a² + b² = c²   ⇒   6² + 8² = 36 + 64 = 100",
-    poprawnaOdpowiedz: "10",
-    podpowiedz: "Wyciągnij pierwiastek kwadratowy ze 100!",
+    tytulZadania: "Zagadka wartości bezwględnej",
+    trescZadania: "Jaką postać przyjmie wyrażenie |2√3 - 4| po opuszczeniu znaku wartości bezwzględnej?", 
+    wzorMatematyczny: "|x| = x gdy x >=0, |x| = -x gdy x<0",
+    poprawnaOdpowiedz: "-2√3 + 4",
+    podpowiedz: "Sprawdź ile wynosi przybliżenie √3",
     wdrozenieCloudflare: "W przygotowaniu (Lokalnie)"
 };
